@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Landing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <div class="top-bar container">
+        <img class="brand-logo" src="./images/Meddical.svg" alt="Meddical" />
+        <img
+          class="top-info"
+          src="./images/Group 179.png"
+          alt="Emergency, work hour and location information"
+        />
+      </div>
+
+      <nav class="main-nav">
+        <div class="container nav-inner">
+          <button
+            class="menu-btn"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="./hero.html" class="active">Home</a></li>
+            <li><a href="./about.html">About us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./doctors.html">Doctors</a></li>
+            <li><a href="./news.html">News</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button class="search-btn" aria-label="Search">⌕</button>
+            <button
+              class="appointment-btn"
+              onclick="location.href = './appointment.html'"
+            >
+              Appointment
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg-shape-left"></div>
+        <div class="hero-bg-shape-right"></div>
+
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="kicker">CARING FOR LIFE</p>
+            <h1>Leading the Way<br />in Medical Excellence</h1>
+           
+            <button class="services-btn"
+            onclick="location.href = './services.html'"
+            >
+              Our Services
+            </button>
+          </div>
+          <div class="hero-image-wrap">
+            <img
+              src="./images/Rectangle 20(1).png"
+              alt="Doctor smiling"
+              class="hero-image"
+            />
+          </div>
+        </div>
+
+        <div class="container cards-wrap">
+          <img
+            src="./images/Group 181.png"
+            alt="Book appointment cards"
+            class="cards-image"
+          />
+        </div>
+      </section>
+
+      <section class="welcome section-gap" id="about">
+        <div class="container center-intro">
+          <p class="section-kicker">WELCOME TO MEDDICAL</p>
+          <h2>A Great Place to Receive Care</h2>
+          <img
+            src="./images/Group 183.png"
+            alt="Medical team"
+            class="banner-image"
+          />
+          <p class="section-note">
+            Care for our patients, every day and every moment.
+          </p>
+        </div>
+      </section>
+
+      <section class="services-overview section-gap" id="services">
+        <div class="container center-intro small-head">
+          <p class="section-kicker">CARE YOU CAN BELIEVE IN</p>
+          <h2>Our Services</h2>
+        </div>
+
+        <div class="container services-layout">
+          <img
+            src="./images/Group 105.png"
+            alt="Service categories"
+            class="service-menu-img"
+          />
+
+          <article class="service-feature">
+            <h3>A passion for putting patients first.</h3>
+            <ul class="service-points">
+              <li>A passion for healing</li>
+              <li>5-Star care</li>
+              <li>All our best</li>
+              <li>Believe in us</li>
+              <li>A legacy of excellence</li>
+              <li>Always caring</li>
+            </ul>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+              placerat scelerisque tortor ornare ornare. Convallis felis vitae
+              tortor augue.
+            </p>
+            <p>
+              Velit nascetur proin massa in. Consequat faucibus porttitor enim
+              et.
+            </p>
+          </article>
+
+          <div class="service-images">
+            <img src="./images/Group 186.png" alt="Consultation" />
+            <img src="./images/Group 187.png" alt="Medical team" />
+          </div>
+        </div>
+      </section>
+
+      <section class="specialties section-gap">
+        <div class="container center-intro small-head">
+          <p class="section-kicker">ALWAYS CARING</p>
+          <h2>Our Specialties</h2>
+        </div>
+        <div class="container">
+          <img
+            src="./images/Group 38.png"
+            alt="Our specialties"
+            class="specialties-image"
+          />
+        </div>
+      </section>
+
+      <section class="appointment-section section-gap" id="appointment">
+        <div class="container appointment-grid">
+          <div class="appointment-copy"></div>
+
+          <form class="appointment-form">
+            <input type="text" placeholder="Name" />
+            <select>
+              <option>Gender</option>
+            </select>
+            <input type="email" placeholder="Email" />
+            <input type="tel" placeholder="Phone" />
+            <input type="date" />
+            <input type="time" />
+            <select>
+              <option>Doctor</option>
+            </select>
+            <select>
+              <option>Department</option>
+            </select>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">SUBMIT</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="doctors section-gap" id="doctors">
+        <div class="container center-intro small-head">
+          <p class="section-kicker">TRUSTED CARE</p>
+          <h2>Our Doctors</h2>
+        </div>
+
+        <div class="container doctor-grid">
+          <article class="doctor-card">
+            <img src="./images/Rectangle 20(2).png" alt="Doctor" />
+            <div class="doctor-info">
+              <p class="doctor-name">Doctor's Name</p>
+              <p class="doctor-role">NEUROLOGY</p>
+              <div class="social-row">
+                <span>in</span><span>f</span><span>t</span>
+              </div>
+            </div>
+            <a href="#" class="doctor-profile-link">View Profile</a>
+          </article>
+          <article class="doctor-card">
+            <img src="./images/Rectangle 20.png" alt="Doctor" />
+            <div class="doctor-info">
+              <p class="doctor-name">Doctor's Name</p>
+              <p class="doctor-role">NEUROLOGY</p>
+              <div class="social-row">
+                <span>in</span><span>f</span><span>t</span>
+              </div>
+            </div>
+            <a href="#" class="doctor-profile-link">View Profile</a>
+          </article>
+          <article class="doctor-card">
+            <img src="./images/Rectangle 20(1).png" alt="Doctor" />
+            <div class="doctor-info">
+              <p class="doctor-name">Doctor's Name</p>
+              <p class="doctor-role">NEUROLOGY</p>
+              <div class="social-row">
+                <span>in</span><span>f</span><span>t</span>
+              </div>
+            </div>
+            <a href="#" class="doctor-profile-link">View Profile</a>
+          </article>
+        </div>
+
+        <div class="container section-dots" aria-hidden="true">
+          <span></span><span class="active"></span><span></span>
+        </div>
+      </section>
+
+      <section class="news section-gap" id="news">
+        <div class="container center-intro small-head">
+          <p class="section-kicker">BETTER INFORMATION, BETTER HEALTH</p>
+          <h2>News</h2>
+        </div>
+
+        <div class="container news-grid">
+          <article class="news-item">
+            <img src="./images/Rectangle 34.png" alt="News" />
+            <div>
+              <p class="news-date">Monday 05, September 2021 | By Author</p>
+              <h3>This Article's Title goes Here, but not too long.</h3>
+              <img
+                src="./images/Group 66.png"
+                alt="68 views and 86 likes"
+                class="news-meta-icons"
+              />
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="./images/Rectangle 34.png" alt="News" />
+            <div>
+              <p class="news-date">Monday 05, September 2021 | By Author</p>
+              <h3>This Article's Title goes Here, but not too long.</h3>
+              <img
+                src="./images/Group 66.png"
+                alt="68 views and 86 likes"
+                class="news-meta-icons"
+              />
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="./images/Rectangle 34.png" alt="News" />
+            <div>
+              <p class="news-date">Monday 05, September 2021 | By Author</p>
+              <h3>This Article's Title goes Here, but not too long.</h3>
+              <img
+                src="./images/Group 66.png"
+                alt="68 views and 86 likes"
+                class="news-meta-icons"
+              />
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="./images/Rectangle 34.png" alt="News" />
+            <div>
+              <p class="news-date">Monday 05, September 2021 | By Author</p>
+              <h3>This Article's Title goes Here, but not too long.</h3>
+              <img
+                src="./images/Group 66.png"
+                alt="68 views and 86 likes"
+                class="news-meta-icons"
+              />
+            </div>
+          </article>
+        </div>
+
+        <div class="container section-dots" aria-hidden="true">
+          <span></span><span class="active"></span><span></span>
+        </div>
+      </section>
+
+      <section class="contact-cards section-gap" id="contact">
+        <div class="container center-intro small-head">
+          <p class="section-kicker">GET IN TOUCH</p>
+          <h2>Contact</h2>
+        </div>
+
+        <div class="container contact-grid">
+          <article>
+            <h3>EMERGENCY</h3>
+            <p>(237) 681-812-255</p>
+            <p>(237) 666-331-894</p>
+          </article>
+          <article>
+            <h3>LOCATION</h3>
+            <p>0123 Some Place</p>
+            <p>9876 Some Country</p>
+          </article>
+          <article>
+            <h3>EMAIL</h3>
+            <p>ihelp@company.com</p>
+            <p>hello@company.com</p>
+          </article>
+          <article>
+            <h3>WORKING HOURS</h3>
+            <p>Mon to Sat 09:00 - 20:00</p>
+            <p>Sunday Emergency only</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="./images/Meddical.svg" alt="Meddical" />
+          <p>Leading the Way in Medical Excellence, Trusted Care.</p>
+        </div>
+        <div>
+          <h4>Important Links</h4>
+          <a href="./appointment.html">Appointment</a>
+          <a href="./doctors.html">Doctors</a>
+          <a href="./services.html">Services</a>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <p>Call: (237) 681-812-255</p>
+          <p>Email: ihelp@company.com</p>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>2026 Hospital Name All Rights Reserved by PNTEC-LTD</p>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

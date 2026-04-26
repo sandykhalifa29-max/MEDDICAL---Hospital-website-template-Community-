@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News - Medical Landing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-bar container">
+        <img
+          class="brand-logo"
+          src="./images/Meddical.svg"
+          alt="Meddical"
+        /><img
+          class="top-info"
+          src="./images/Group 179.png"
+          alt="Emergency, work hour and location information"
+        />
+      </div>
+      <nav class="main-nav">
+        <div class="container nav-inner">
+          <button
+            class="menu-btn"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./doctors.html">Doctors</a></li>
+            <li><a href="./news.html" class="active">News</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button class="search-btn" aria-label="Search">⌕</button
+            ><button
+              class="appointment-btn"
+              onclick="location.href = './appointment.html'"
+            >
+              Appointment
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        class="page-hero"
+        style="--page-image: url(&quot;./images/Group 183.png&quot;)"
+      >
+        <div class="container">
+          <p class="section-kicker">HOME / NEWS</p>
+          <h1>Our Posts</h1>
+        </div>
+      </section>
+
+      <section class="section-gap">
+        <div class="container blog-layout">
+          <div class="blog-list">
+            <article class="blog-card">
+              <img src="./images/Group 187.png" alt="Post" />
+              <div>
+                <p class="news-date">Monday 05, September 2026</p>
+                <h3>A passion for putting patients first.</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Quisque placerat scelerisque.
+                </p>
+                <a class="read-btn" href="./single-news.html">Read More</a>
+              </div>
+            </article>
+            <article class="blog-card">
+              <img src="./images/Group 186.png" alt="Post" />
+              <div>
+                <p class="news-date">Monday 05, September 2026</p>
+                <h3>A passion for putting patients first.</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Quisque placerat scelerisque.
+                </p>
+                <a class="read-btn" href="./single-news.html">Read More</a>
+              </div>
+            </article>
+            <article class="blog-card">
+              <img src="./images/Rectangle 34.png" alt="Post" />
+              <div>
+                <p class="news-date">Monday 05, September 2026</p>
+                <h3>A passion for putting patients first.</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Quisque placerat scelerisque.
+                </p>
+                <a class="read-btn" href="./single-news.html">Read More</a>
+              </div>
+            </article>
+            <article class="blog-card">
+              <img src="./images/Group 187.png" alt="Post" />
+              <div>
+                <p class="news-date">Monday 05, September 2026</p>
+                <h3>A passion for putting patients first.</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Quisque placerat scelerisque.
+                </p>
+                <a class="read-btn" href="./single-news.html">Read More</a>
+              </div>
+            </article>
+          </div>
+          <aside class="blog-sidebar">
+            <h3>Recent Posts</h3>
+            <ul>
+              <li>How to build healthy habits daily</li>
+              <li>Top emergency tips you should know</li>
+              <li>What to expect in modern clinics</li>
+            </ul>
+            <h3>Categories</h3>
+            <ul>
+              <li>Surgery</li>
+              <li>Cardiology</li>
+              <li>Care</li>
+              <li>Education</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact-cards section-gap">
+        <div class="container center-intro small-head">
+          <p class="section-kicker">GET IN TOUCH</p>
+          <h2>Contact</h2>
+        </div>
+        <div class="container contact-grid">
+          <article>
+            <h3>EMERGENCY</h3>
+            <p>(237) 681-812-255</p>
+            <p>(237) 666-331-894</p>
+          </article>
+          <article>
+            <h3>LOCATION</h3>
+            <p>0123 Some Place</p>
+            <p>9876 Some Country</p>
+          </article>
+          <article>
+            <h3>EMAIL</h3>
+            <p>ihelp@company.com</p>
+            <p>hello@company.com</p>
+          </article>
+          <article>
+            <h3>WORKING HOURS</h3>
+            <p>Mon to Sat 09:00 - 20:00</p>
+            <p>Sunday Emergency only</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="./images/Meddical.svg" alt="Meddical" />
+          <p>Leading the Way in Medical Excellence, Trusted Care.</p>
+        </div>
+        <div>
+          <h4>Important Links</h4>
+          <a href="./appointment.html">Appointment</a
+          ><a href="./doctors.html">Doctors</a
+          ><a href="./services.html">Services</a>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <p>Call: (237) 681-812-255</p>
+          <p>Email: ihelp@company.com</p>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" /><button
+              type="submit"
+            >
+              Send
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>2026 Hospital Name All Rights Reserved by PNTEC-LTD</p>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
